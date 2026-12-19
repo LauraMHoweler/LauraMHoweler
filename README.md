@@ -46,6 +46,7 @@ Meu nome é **Laura Maria Howeler**, tenho 20 anos e sou estudante do 4º perío
 Repositórios com atividades, listas de exercícios e trabalhos desenvolvidos durante a graduação:
 
 - 📚 **[ED43S — Estrutura de Dados 2](https://github.com/LauraMHoweler/ED43S)**
+- 📚 **[AD44S — Aplicações Distribuídas e Concorrentes](https://github.com/LauraMHoweler/AD44S)**
 <!--
 **LauraMHoweler/LauraMHoweler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
